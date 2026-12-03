@@ -1,0 +1,4 @@
+# path  color  size  opacity
+images/note-left-company.png  red  0.55  0.22
+images/note-still-at-company.png  red  0.55  0.22
+images/hubspot-workflow.png  red  0.55  0.22
